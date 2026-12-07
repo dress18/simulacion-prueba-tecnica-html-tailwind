@@ -6,6 +6,7 @@
   --color-titles: #fafafa;
   --color-text: rgb(163, 174, 172);
   --color-button: rgb(245, 157, 19);
+  --color-figures: rgb(41, 53, 73);
 }
 
 @keyframes scroll {
