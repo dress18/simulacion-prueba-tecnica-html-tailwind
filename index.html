@@ -90,10 +90,14 @@
     <section class="flex flex-col bg-main/80 border-b border-body/10 max-w-7xl mx-auto my-8 py-12 px-4 md:px-6 lg:px-8 items-center" id="galeria">
       <p class="text-button font-semibold text-center text-lg">Recorrido Visual</p>
       <h2 class="text-3xl text-titles text-center font-semibold leading-relaxed">Nuestros Recursos en Acción</h2>
-      <p class="text-lg text-center">Desliza entre los cuatro ejes operativos utilizando los controles del carrusel.</p>
-      <div class="my-4 relative w-full max-w-2xl overflow-hidden rounded-2xl border border-slate-600/70 bg-slate-800/50 shadow-lg">
-    <!-- Contenedor de diapositivas -->
-    <div id="carousel-track" class="flex transition-transform duration-500 ease-out">
+      <p class="text-lg text-center">Selecciona uno de los cuatro ejes operativos utilizando los controles del carrusel.</p>
+      <div class="visual-carousel my-4 relative w-full max-w-2xl">
+        <input class="carousel-slide-input sr-only" type="radio" name="visual-slide" id="visual-slide-1" aria-label="Tarjeta 1 de 4: Sede Judicial" checked>
+        <input class="carousel-slide-input sr-only" type="radio" name="visual-slide" id="visual-slide-2" aria-label="Tarjeta 2 de 4: Investigación de Campo">
+        <input class="carousel-slide-input sr-only" type="radio" name="visual-slide" id="visual-slide-3" aria-label="Tarjeta 3 de 4: Control de Procedimientos">
+        <input class="carousel-slide-input sr-only" type="radio" name="visual-slide" id="visual-slide-4" aria-label="Tarjeta 4 de 4: Garantías y Debido Proceso">
+        <div class="carousel-window relative overflow-hidden rounded-2xl border border-slate-600/70 bg-slate-800/50 shadow-lg">
+          <div id="carousel-track" class="carousel-track flex transition-transform duration-500 ease-out">
       <div class="w-full shrink-0">
         <figure class="flex min-h-115 flex-col items-center px-14 pb-10 pt-11 text-center sm:px-16">
           <img src="./src/assets/courthouse.png" alt="Sede judicial" class="mb-7 h-36 w-36 shrink-0 rounded-3xl bg-slate-900 p-5 object-contain" />
@@ -126,33 +130,25 @@
           <p class="mt-4 text-sm text-slate-400">Fuente: <a href="#" class="text-slate-400 underline underline-offset-2">Hilmy Abiyyu A. (Flaticon)</a></p>
         </figure>
       </div>
-    </div>
+          </div>
 
-    <!-- Botón anterior -->
-    <button
-      id="prev-btn"
-      type="button"
-      aria-label="Anterior"
-      class="absolute left-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-slate-950/80 text-xl text-white transition hover:bg-slate-950 focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-400"
-    >
-      &#10094;
-    </button>
-
-    <!-- Botón siguiente -->
-    <button
-      id="next-btn"
-      type="button"
-      aria-label="Siguiente"
-      class="absolute right-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-slate-950/80 text-xl text-white transition hover:bg-slate-950 focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-400"
-    >
-      &#10095;
-    </button>
-      </div>
-      <div id="carousel-dots" class="mb-4 flex justify-center gap-3" role="group" aria-label="Elegir tarjeta del carrusel">
-        <button type="button" class="h-4 w-4 rounded-full bg-amber-400 transition" aria-label="Ir a la tarjeta 1" aria-current="true" data-slide="0"></button>
-        <button type="button" class="h-4 w-4 rounded-full bg-slate-500 transition hover:bg-slate-300" aria-label="Ir a la tarjeta 2" data-slide="1"></button>
-        <button type="button" class="h-4 w-4 rounded-full bg-slate-500 transition hover:bg-slate-300" aria-label="Ir a la tarjeta 3" data-slide="2"></button>
-        <button type="button" class="h-4 w-4 rounded-full bg-slate-500 transition hover:bg-slate-300" aria-label="Ir a la tarjeta 4" data-slide="3"></button>
+          <div class="carousel-controls">
+            <label for="visual-slide-4" class="carousel-arrow carousel-prev absolute left-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-slate-950/80 text-xl text-white transition hover:bg-slate-950" aria-label="Anterior">&#10094;</label>
+            <label for="visual-slide-1" class="carousel-arrow carousel-prev absolute left-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-slate-950/80 text-xl text-white transition hover:bg-slate-950" aria-label="Anterior">&#10094;</label>
+            <label for="visual-slide-2" class="carousel-arrow carousel-prev absolute left-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-slate-950/80 text-xl text-white transition hover:bg-slate-950" aria-label="Anterior">&#10094;</label>
+            <label for="visual-slide-3" class="carousel-arrow carousel-prev absolute left-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-slate-950/80 text-xl text-white transition hover:bg-slate-950" aria-label="Anterior">&#10094;</label>
+            <label for="visual-slide-2" class="carousel-arrow carousel-next absolute right-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-slate-950/80 text-xl text-white transition hover:bg-slate-950" aria-label="Siguiente">&#10095;</label>
+            <label for="visual-slide-3" class="carousel-arrow carousel-next absolute right-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-slate-950/80 text-xl text-white transition hover:bg-slate-950" aria-label="Siguiente">&#10095;</label>
+            <label for="visual-slide-4" class="carousel-arrow carousel-next absolute right-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-slate-950/80 text-xl text-white transition hover:bg-slate-950" aria-label="Siguiente">&#10095;</label>
+            <label for="visual-slide-1" class="carousel-arrow carousel-next absolute right-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-slate-950/80 text-xl text-white transition hover:bg-slate-950" aria-label="Siguiente">&#10095;</label>
+          </div>
+        </div>
+        <div id="carousel-dots" class="mb-4 flex justify-center gap-3" role="group" aria-label="Elegir tarjeta del carrusel">
+          <label for="visual-slide-1" class="carousel-dot h-4 w-4 rounded-full transition" aria-label="Ir a la tarjeta 1"></label>
+          <label for="visual-slide-2" class="carousel-dot h-4 w-4 rounded-full transition" aria-label="Ir a la tarjeta 2"></label>
+          <label for="visual-slide-3" class="carousel-dot h-4 w-4 rounded-full transition" aria-label="Ir a la tarjeta 3"></label>
+          <label for="visual-slide-4" class="carousel-dot h-4 w-4 rounded-full transition" aria-label="Ir a la tarjeta 4"></label>
+        </div>
       </div>
     </section>
     <section class="flex flex-col border-b border-body/10 max-w-7xl mx-auto my-8 py-12 px-4 md:px-6 lg:px-8">
@@ -394,39 +390,3 @@
 </body>
 
 </html>
-<script>
-      const track = document.getElementById('carousel-track');
-    const slides = track.children.length;
-    const prevBtn = document.getElementById('prev-btn');
-    const nextBtn = document.getElementById('next-btn');
-    const carouselDots = document.querySelectorAll('#carousel-dots [data-slide]');
-
-    let currentIndex = 0;
-
-    function updateCarousel() {
-      track.style.transform = `translateX(-${currentIndex * 100}%)`;
-      carouselDots.forEach((dot, index) => {
-        const isCurrent = index === currentIndex;
-        dot.classList.toggle('bg-amber-400', isCurrent);
-        dot.classList.toggle('bg-slate-500', !isCurrent);
-        dot.setAttribute('aria-current', isCurrent ? 'true' : 'false');
-      });
-    }
-
-    carouselDots.forEach((dot) => {
-      dot.addEventListener('click', () => {
-        currentIndex = Number(dot.dataset.slide);
-        updateCarousel();
-      });
-    });
-
-    nextBtn.addEventListener('click', () => {
-      currentIndex = (currentIndex + 1) % slides;
-      updateCarousel();
-    });
-
-    prevBtn.addEventListener('click', () => {
-      currentIndex = (currentIndex - 1 + slides) % slides;
-      updateCarousel();
-    });
-</script>

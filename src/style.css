@@ -47,3 +47,71 @@
     transparent
   );
 }
+
+.carousel-track {
+  width: 100%;
+}
+
+#visual-slide-1:checked ~ .carousel-window .carousel-track {
+  transform: translateX(0);
+}
+
+#visual-slide-2:checked ~ .carousel-window .carousel-track {
+  transform: translateX(-100%);
+}
+
+#visual-slide-3:checked ~ .carousel-window .carousel-track {
+  transform: translateX(-200%);
+}
+
+#visual-slide-4:checked ~ .carousel-window .carousel-track {
+  transform: translateX(-300%);
+}
+
+.carousel-arrow {
+  display: none;
+  cursor: pointer;
+}
+
+#visual-slide-1:checked ~ .carousel-window .carousel-controls .carousel-prev[for="visual-slide-4"],
+#visual-slide-1:checked ~ .carousel-window .carousel-controls .carousel-next[for="visual-slide-2"],
+#visual-slide-2:checked ~ .carousel-window .carousel-controls .carousel-prev[for="visual-slide-1"],
+#visual-slide-2:checked ~ .carousel-window .carousel-controls .carousel-next[for="visual-slide-3"],
+#visual-slide-3:checked ~ .carousel-window .carousel-controls .carousel-prev[for="visual-slide-2"],
+#visual-slide-3:checked ~ .carousel-window .carousel-controls .carousel-next[for="visual-slide-4"],
+#visual-slide-4:checked ~ .carousel-window .carousel-controls .carousel-prev[for="visual-slide-3"],
+#visual-slide-4:checked ~ .carousel-window .carousel-controls .carousel-next[for="visual-slide-1"] {
+  display: flex;
+  cursor: pointer;
+}
+
+.carousel-dot {
+  display: block;
+  cursor: pointer;
+  background-color: rgb(100 116 139);
+}
+
+.carousel-dot:hover {
+  background-color: rgb(203 213 225);
+}
+
+#visual-slide-1:checked ~ #carousel-dots label[for="visual-slide-1"],
+#visual-slide-2:checked ~ #carousel-dots label[for="visual-slide-2"],
+#visual-slide-3:checked ~ #carousel-dots label[for="visual-slide-3"],
+#visual-slide-4:checked ~ #carousel-dots label[for="visual-slide-4"] {
+  background-color: rgb(251 191 36);
+}
+
+#visual-slide-1:focus-visible ~ #carousel-dots label[for="visual-slide-1"],
+#visual-slide-2:focus-visible ~ #carousel-dots label[for="visual-slide-2"],
+#visual-slide-3:focus-visible ~ #carousel-dots label[for="visual-slide-3"],
+#visual-slide-4:focus-visible ~ #carousel-dots label[for="visual-slide-4"] {
+  outline: 2px solid rgb(251 191 36);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track {
+    transition: none;
+  }
+}
