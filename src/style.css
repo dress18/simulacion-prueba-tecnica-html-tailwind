@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+:root{
+  --bg-main: rgb(21, 28, 42);
+  --color-titles: #fafafa;
+  --color-text: rgb(163, 174, 172);
+  --color-button: rgb(245, 157, 19);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Se desplaza exactamente el 50% (el ancho del primer grupo de tarjetas) */
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: scroll 35s linear infinite;
+}
+
+/* Pausa la animación cuando el usuario pasa el cursor por encima */
+.marquee-wrapper:hover .animate-marquee {
+  animation-play-state: paused;
+}
+
+/* Efecto de desvanecimiento suave en los bordes izquierdo y derecho */
+.mask-edges {
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+}
